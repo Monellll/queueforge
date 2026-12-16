@@ -1,0 +1,32 @@
+{
+  "name": "queueforge",
+  "version": "1.0.0",
+  "description": "Persistent SQLite-backed background job queue with atomic claiming, priority scheduling, exponential backoff retries, timeouts, and dead-letter queue replay.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "demo": "node src/demo.ts"
+  },
+  "keywords": [
+    "job-queue",
+    "background-jobs",
+    "sqlite",
+    "worker",
+    "dead-letter-queue",
+    "exponential-backoff",
+    "retry",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Monellll/queueforge.git"
+  }
+}
